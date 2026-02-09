@@ -1,0 +1,1 @@
+hotspot and position together
