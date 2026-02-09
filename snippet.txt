@@ -1,0 +1,20 @@
+<model-viewer src="Nurul Nazurah Binte Mohamad Fauzi_2400188E_DVE.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1.2" camera-orbit="-637.6deg 56.53deg 0.213m" field-of-view="30deg" exposure="0.65" shadow-softness="1" auto-rotate>
+    <button class="Hotspot" slot="hotspot-1" data-position="-0.02698846998406567m 0.009743032465741888m 0.01867915227793515m" data-normal="-0.37139101211894004m -2.0616321018779398e-16m 0.9284765565792544m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Blade</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="0.046625034332275384m 0.006053296940905973m -0.010863936640764012m" data-normal="1m -4.1142302278780063e-32m -2.7755575615628914e-17m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Plunger</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="0.033358091479576565m 0.010588848732943561m 0.013429531023577253m" data-normal="0.32249716078087654m -2.1018085743727566e-16m 0.946570431234926m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Snap-On Ends</div>
+    </button><button class="Hotspot" slot="hotspot-7" data-position="-0.00036657653267375067m 0.012912223815917959m -0.00705192941351882m" data-normal="4.3140830754274083e-32m 1m 2.2204460492503136e-16m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Handle</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>

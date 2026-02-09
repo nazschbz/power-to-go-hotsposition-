@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>&lt;model-viewer&gt; template</title>
+    <meta charset="utf-8">
+    <meta name="description" content="&lt;model-viewer&gt; template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <!-- <model-viewer> HTML element -->
+    <model-viewer src="Nurul Nazurah Binte Mohamad Fauzi_2400188E_DVE.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1.2" camera-orbit="697.6deg 56.53deg 0.213m" field-of-view="30deg" exposure="0.65" shadow-softness="1" auto-rotate id='gear'>
+
+      <button class="Hotspot" slot="hotspot-1" data-position="-0.02698846998406567m 0.009743032465741888m 0.01867915227793515m" data-normal="-0.37139101211894004m -2.0616321018779398e-16m 0.9284765565792544m" data-visibility-attribute="visible" onMouseOver="addhotspot1()" onMouseOut="removehotspot1()">
+          <div class="HotspotAnnotation" id="hotspot1" style="visibility:hidden">Blade</div>
+      </button>
+
+<button class="Hotspot" slot="hotspot-3" data-position="0.046625034332275384m 0.006053296940905973m -0.010863936640764012m" data-normal="1m -4.1142302278780063e-32m -2.7755575615628914e-17m" data-visibility-attribute="visible" onMouseOver="addhotspot3()" onMouseOut="removehotspot3()">
+          <div class="HotspotAnnotation" id="hotspot3" style="visibility:hidden">Plunger</div>
+      </button>
+
+<button class="Hotspot" slot="hotspot-5" data-position="0.033358091479576565m 0.010588848732943561m 0.013429531023577253m" data-normal="0.32249716078087654m -2.1018085743727566e-16m 0.946570431234926m" data-visibility-attribute="visible" onMouseOver="addhotspot5()" onMouseOut="removehotspot5()">
+          <div class="HotspotAnnotation" id="hotspot5" style="visibility:hidden">Snap-On Ends</div>
+      </button>
+
+<button class="Hotspot" slot="hotspot-7" data-position="-0.00036657653267375067m 0.012912223815917959m -0.00705192941351882m" data-normal="4.3140830754274083e-32m 1m 2.2204460492503136e-16m" data-visibility-attribute="visible" onMouseOver="addhotspot7()" onMouseOut="removehotspot7()">
+          <div class="HotspotAnnotation" id="hotspot7" style="visibility:hidden">Handle</div>
+      </button>
+
+      <div class="progress-bar hide" slot="progress-bar">
+          <div class="update-bar"></div>
+      </div>
+      <button slot="ar-button" id="ar-button">
+          View in your space
+      </button>
+      <div id="ar-prompt">
+          <img src="ar_hand_prompt.png">
+      </div>
+
+
+</div>
+<div style="position:absolute; bottom:0px; right:0px">
+<button onClick="setOrbit('-618.5deg 4.765deg 0.213m')">Top</button>
+<button onClick="setOrbit('-709.9deg 62.38deg 0.213m')">Side</button>
+<button onClick="setOrbit('-571.3deg 64.76deg 0.213m')">Back</button>
+
+
+    </model-viewer>  
+
+<script>
+  function addhotspot1(){
+  document.getElementById("hotspot1").style.visibility="visible"
+  }
+  function removehotspot1(){
+  document.getElementById("hotspot1").style.visibility="hidden";
+  }
+  </script>
+
+<script>
+  function addhotspot3(){
+  document.getElementById("hotspot3").style.visibility="visible"
+  }
+  function removehotspot3(){
+  document.getElementById("hotspot3").style.visibility="hidden";
+  }
+  </script>
+
+<script>
+  function addhotspot5(){
+  document.getElementById("hotspot5").style.visibility="visible"
+  }
+  function removehotspot5(){
+  document.getElementById("hotspot5").style.visibility="hidden";
+  }
+  </script>
+
+<script>
+  function addhotspot7(){
+  document.getElementById("hotspot7").style.visibility="visible"
+  }
+  function removehotspot7(){
+  document.getElementById("hotspot7").style.visibility="hidden";
+  }
+  </script>
+
+
+<script>
+  function setOrbit(orbit) {
+document.getElementById('gear').cameraOrbit = orbit;
+}
+  </script>
+
+    <script src="script.js"></script>
+    <!-- Loads <model-viewer> for browsers: -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  </body>
+</html>
